@@ -1790,7 +1790,7 @@ static u8 is_rtw_ndev(struct net_device *ndev)
 	return ndev->netdev_ops
 		&& ndev->netdev_ops->ndo_start_xmit == rtw_xmit_entry;
 #endif
-#if (LINUX_VERSION_CODE >= KERNEL_VERSION(2, 6, 29)) && (LINUX_VERSION_CODE < KERNEL_VERSION(7, 4, 0)))
+#if (LINUX_VERSION_CODE >= KERNEL_VERSION(2, 6, 29)) && (LINUX_VERSION_CODE < KERNEL_VERSION(7, 4, 0))
 	return ndev->netdev_ops
 		&& ndev->netdev_ops->ndo_do_ioctl
 		&& ndev->netdev_ops->ndo_do_ioctl == rtw_ioctl;
